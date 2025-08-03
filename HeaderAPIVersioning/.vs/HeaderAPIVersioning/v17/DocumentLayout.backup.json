@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oussa\\Desktop\\DotNet Tuttorials\\Asp.NetCore API\\API Versioning\\HeaderAPIVersioning\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{404AC2A3-BE5D-4053-BAF7-B54EC9B7DB51}|HeaderAPIVersioning\\HeaderAPIVersioning.csproj|c:\\users\\oussa\\desktop\\dotnet tuttorials\\asp.netcore api\\api versioning\\headerapiversioning\\headerapiversioning\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{404AC2A3-BE5D-4053-BAF7-B54EC9B7DB51}|HeaderAPIVersioning\\HeaderAPIVersioning.csproj|solutionrelative:headerapiversioning\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{404AC2A3-BE5D-4053-BAF7-B54EC9B7DB51}|HeaderAPIVersioning\\HeaderAPIVersioning.csproj|c:\\users\\oussa\\desktop\\dotnet tuttorials\\asp.netcore api\\api versioning\\headerapiversioning\\headerapiversioning\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{404AC2A3-BE5D-4053-BAF7-B54EC9B7DB51}|HeaderAPIVersioning\\HeaderAPIVersioning.csproj|solutionrelative:headerapiversioning\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\oussa\\Desktop\\DotNet Tuttorials\\Asp.NetCore API\\API Versioning\\HeaderAPIVersioning\\HeaderAPIVersioning\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "HeaderAPIVersioning\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\oussa\\Desktop\\DotNet Tuttorials\\Asp.NetCore API\\API Versioning\\HeaderAPIVersioning\\HeaderAPIVersioning\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "HeaderAPIVersioning\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:09:32.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\oussa\\Desktop\\DotNet Tuttorials\\Asp.NetCore API\\API Versioning\\HeaderAPIVersioning\\HeaderAPIVersioning\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "HeaderAPIVersioning\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\oussa\\Desktop\\DotNet Tuttorials\\Asp.NetCore API\\API Versioning\\HeaderAPIVersioning\\HeaderAPIVersioning\\Models\\Product.cs",
+              "RelativeToolTip": "HeaderAPIVersioning\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:07:28.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

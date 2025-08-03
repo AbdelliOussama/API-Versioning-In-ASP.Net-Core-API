@@ -1,0 +1,6 @@
+@HeaderAPIVersioning_HostAddress = http://localhost:5004
+
+GET {{HeaderAPIVersioning_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

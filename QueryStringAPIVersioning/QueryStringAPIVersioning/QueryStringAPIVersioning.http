@@ -1,0 +1,6 @@
+@QueryStringAPIVersioning_HostAddress = http://localhost:5281
+
+GET {{QueryStringAPIVersioning_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

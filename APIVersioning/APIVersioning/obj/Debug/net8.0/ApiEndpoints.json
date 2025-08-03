@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "APIVersioning.Controllers.ProductsController",
+    "Method": "GetV1",
+    "RelativePath": "api/products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "APIVersioning.Controllers.ProductsController",
+    "Method": "GetV2",
+    "RelativePath": "api/products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "APIVersioning.Controllers.ProductsController",
+    "Method": "PostV1",
+    "RelativePath": "api/products",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "APIVersioning.DTOs.ProductCreateRequestV1",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "APIVersioning.Controllers.ProductsController",
+    "Method": "PostV2",
+    "RelativePath": "api/products",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "APIVersioning.DTOs.ProductCreateRequestV2",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
